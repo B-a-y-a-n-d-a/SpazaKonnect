@@ -1,0 +1,34 @@
+# ── Environment & Secrets ────────────────────────────────────
+.env
+.env.local
+.env.production
+
+# ── Node.js ──────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ── Uploads (user files — not committed to git) ──────────────
+uploads/
+
+# ── OS Files ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editor / IDE ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Logs ─────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── Build / Misc ─────────────────────────────────────────────
+dist/
+build/
+.cache/
